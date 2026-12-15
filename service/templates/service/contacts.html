@@ -1,0 +1,411 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Danielrusky — продажа новых и подержанных автомобилей</title>
+<meta name="description" content="Автосалон Danielrusky: новые и б/у автомобили, trade-in, кредит, гарантия. Подберём авто под ваш бюджет." />
+
+<link rel="icon" href="/favicon.ico" />
+
+<!-- Предзагрузка изображений и стилей -->
+<link rel="preload" href="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1920&q=80" as="image" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1609521263047-f8f205293bb4?w=800&q=80" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1606157922522-2439ec64c2df?w=800&q=80" />
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80" />
+
+<!-- Стили -->
+<link href="{% static 'css/d052e5f2299f2e80.css' %}" rel="stylesheet">
+
+<!-- Скрипты -->
+<script src="/_next/static/chunks/752bea8c8f15cedd.js" async></script>
+<script src="/_next/static/chunks/d217698e32abd0dc.js" async></script>
+<script src="/_next/static/chunks/turbopack-c20dceeb30188926.js" async></script>
+<script src="/_next/static/chunks/42879de7b8087bc9.js" async></script>
+<script src="/_next/static/chunks/e8519c6a83d3317d.js" async></script>
+<script src="/_next/static/chunks/a6dad97d9634a72d.js" noModule></script>
+<!-- Внешние скрипты -->
+<script src="https://host-ai.site/host-ai-scripts.js?v=2"></script>
+<script src="https://host-ai.site/host-ai-banner.js?v=2"></script>
+</head>
+<body class="antialiased">
+
+<!-- Заголовок сайта -->
+<header id="home-header" class="fixed top-0 right-0 left-0 z-50 transition-all duration-300 bg-transparent">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+    <a href="#" class="group flex items-center gap-2.5">
+      <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/20 text-accent transition-colors group-hover:bg-accent group-hover:text-primary">
+        <!-- Иконка автомобиля -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-car h-5 w-5" aria-hidden="true">
+          <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+          <circle cx="7" cy="17" r="2"></circle>
+          <path d="M9 17h6"></path>
+          <circle cx="17" cy="17" r="2"></circle>
+        </svg>
+      </span>
+      <span class="text-xl font-bold tracking-tight text-white">Danielrusky</span>
+    </a>
+    <nav class="hidden items-center gap-8 md:flex">
+      <a href="#home-catalog" class="text-sm font-medium text-white/80 transition-colors hover:text-accent">Каталог</a>
+      <a href="#home-benefits" class="text-sm font-medium text-white/80 transition-colors hover:text-accent">Преимущества</a>
+      <a href="#home-process" class="text-sm font-medium text-white/80 transition-colors hover:text-accent">Как купить</a>
+      <a href="#home-contact" class="text-sm font-medium text-white/80 transition-colors hover:text-accent">Контакты</a>
+    </nav>
+    <div class="hidden md:block">
+      <a href="#home-contact" class="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm transition-all duration-300 cursor-pointer bg-accent text-primary font-semibold hover:bg-accent-hover shadow-lg shadow-accent/20">Оставить заявку</a>
+    </div>
+    <button type="button" class="rounded-lg p-2 text-white md:hidden" aria-label="Открыть меню">
+      <!-- Иконка меню -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-6 w-6" aria-hidden="true">
+        <path d="M4 5h16"></path>
+        <path d="M4 12h16"></path>
+        <path d="M4 19h16"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- Секция героя -->
+<section id="home-hero" class="relative flex min-h-screen items-center overflow-hidden bg-primary">
+  <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1920&q=80" alt="Премиальный автомобиль" class="absolute inset-0 h-full w-full object-cover"/>
+  <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-primary/40"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-primary/30"></div>
+  <div class="relative z-10 mx-auto w-full max-w-7xl px-4 pt-28 pb-20 sm:px-6 lg:px-8">
+    <div class="transition-all duration-700 ease-out translate-y-8 opacity-0" style="transition-delay:0ms">
+      <p class="mb-4 inline-block rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5 text-sm font-medium text-accent backdrop-blur-sm">Новые и автомобили с пробегом</p>
+    </div>
+    <div class="transition-all duration-700 ease-out translate-y-8 opacity-0" style="transition-delay:100ms">
+      <h1 class="max-w-3xl text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+        Автомобили с пробегом и новые — <span class="text-accent">Danielrusky</span>
+      </h1>
+    </div>
+    <div class="transition-all duration-700 ease-out translate-y-8 opacity-0" style="transition-delay:200ms">
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/75 sm:text-xl">
+        Ваш надёжный партнёр в мире автомобилей. Подберём идеальный автомобиль под ваш бюджет с прозрачными условиями и полным юридическим сопровождением.
+      </p>
+    </div>
+    <div class="transition-all duration-700 ease-out translate-y-8 opacity-0" style="transition-delay:300ms">
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#home-catalog" class="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm transition-all duration-300 cursor-pointer bg-accent text-primary font-semibold hover:bg-accent-hover shadow-lg shadow-accent/20">
+          Смотреть каталог
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+        <a href="#home-contact" class="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm transition-all duration-300 cursor-pointer border-2 border-white/30 text-white hover:border-accent hover:text-accent bg-white/5 backdrop-blur-sm">
+          Оставить заявку
+        </a>
+      </div>
+    </div>
+  </div>
+  <a href="#home-stats" class="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 animate-bounce text-white/50 transition-colors hover:text-accent" aria-label="Прокрутить вниз">
+    <!-- Иконка стрелки вниз -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-8 w-8" aria-hidden="true">
+      <path d="m6 9 6 6 6-6"></path>
+    </svg>
+  </a>
+</section>
+
+<!-- Статистика -->
+<section id="home-stats" class="bg-secondary py-16">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 gap-8 lg:grid-cols-4">
+      <div class="text-center">
+        <p class="text-4xl font-bold text-accent sm:text-5xl">12+</p>
+        <p class="mt-2 text-sm text-white/60 sm:text-base">лет на рынке</p>
+      </div>
+      <div class="text-center">
+        <p class="text-4xl font-bold text-accent sm:text-5xl">150+</p>
+        <p class="mt-2 text-sm text-white/60 sm:text-base">авто в наличии</p>
+      </div>
+      <div class="text-center">
+        <p class="text-4xl font-bold text-accent sm:text-5xl">3000+</p>
+        <p class="mt-2 text-sm text-white/60 sm:text-base">довольных клиентов</p>
+      </div>
+      <div class="text-center">
+        <p class="text-4xl font-bold text-accent sm:text-5xl">25+</p>
+        <p class="mt-2 text-sm text-white/60 sm:text-base">брендов</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Каталог автомобилей -->
+<section id="home-catalog" class="bg-surface py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mb-12 max-w-2xl text-center mx-auto">
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl text-primary">Автомобили в наличии</h2>
+      <p class="mt-4 text-lg leading-relaxed text-muted">Широкий выбор новых и подержанных автомобилей с проверенной историей</p>
+      <div class="mt-5 h-1 w-16 rounded-full bg-accent mx-auto"></div>
+    </div>
+    <div class="mb-10 flex justify-center gap-2">
+      <button class="rounded-xl px-5 py-2.5 text-sm font-medium transition-all bg-primary text-white shadow-lg">Все</button>
+      <button class="rounded-xl px-5 py-2.5 text-sm font-medium transition-all bg-white text-muted hover:text-primary">Новые</button>
+      <button class="rounded-xl px-5 py-2.5 text-sm font-medium transition-all bg-white text-muted hover:text-primary">С пробегом</button>
+    </div>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <!-- Карточка автомобиля 1 -->
+      <article class="group overflow-hidden rounded-2xl bg-white shadow-md transition-all hover:-translate-y-1 hover:shadow-xl">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80" alt="BMW X5" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"/>
+          <span class="absolute top-3 left-3 rounded-lg px-3 py-1 text-xs font-semibold bg-accent text-primary">Новый</span>
+        </div>
+        <div class="p-5">
+          <div class="mb-3 flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-bold text-primary">BMW X5</h3>
+              <p class="text-sm text-muted">2022 год</p>
+            </div>
+            <p class="shrink-0 text-lg font-bold text-accent">6 850 000 ₽</p>
+          </div>
+          <div class="flex flex-wrap gap-3 text-xs text-muted">
+            <span class="flex items-center gap-1">
+              <!-- Иконка -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge h-3.5 w-3.5 text-accent"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>Новый
+            </span>
+            <span class="flex items-center gap-1">
+              <!-- Иконка топлива -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-fuel h-3.5 w-3.5 text-accent"><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5"></path></svg>Бензин
+            </span>
+            <span class="flex items-center gap-1">
+              <!-- Коробка передач -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2 h-3.5 w-3.5 text-accent"><circle cx="17" cy="17" r="3"></circle></svg>Автомат
+            </span>
+          </div>
+          <a href="#home-contact" class="mt-4 block w-full rounded-xl border border-primary/10 py-2.5 text-center text-sm font-semibold text-primary transition-colors hover:border-accent hover:bg-accent/5 hover:text-accent">Узнать подробнее</a>
+        </div>
+      </article>
+      <!-- Аналогичные карточки можно добавлять здесь -->
+    </div>
+  </div>
+</section>
+
+<!-- Преимущества -->
+<section id="home-benefits" class="bg-white py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mb-12 max-w-2xl text-center mx-auto">
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl text-primary">Почему выбирают нас</h2>
+      <p class="mt-4 text-lg leading-relaxed text-muted">Прозрачные цены, проверенная история и помощь на каждом этапе покупки</p>
+      <div class="mt-5 h-1 w-16 rounded-full bg-accent mx-auto"></div>
+    </div>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Пример преимущества -->
+      <div class="group rounded-2xl border border-primary/5 bg-surface p-6 hover:border-accent/30 hover:shadow-lg">
+        <span class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-accent">
+          <!-- Иконка -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search h-6 w-6"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+        </span>
+        <h3 class="mb-2 text-lg font-bold text-primary">Проверка автомобиля</h3>
+        <p class="text-sm leading-relaxed text-muted">Полная диагностика технического состояния и юридической чистоты каждого авто.</p>
+      </div>
+      <!-- Другие преимущества по аналогии -->
+    </div>
+  </div>
+</section>
+
+<!-- Отзывы -->
+<section id="home-reviews" class="bg-white py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mb-12 max-w-2xl text-center mx-auto">
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl text-primary">Отзывы клиентов</h2>
+      <p class="mt-4 text-lg leading-relaxed text-muted">Нам доверяют тысячи покупателей по всей России</p>
+      <div class="mt-5 h-1 w-16 rounded-full bg-accent mx-auto"></div>
+    </div>
+    <div class="grid gap-6 md:grid-cols-3">
+      <!-- Отзыв -->
+      <div class="relative rounded-2xl border border-primary/5 bg-surface p-6 shadow-lg transition-shadow hover:shadow-xl">
+        <svg class="lucide lucide-quote absolute top-5 right-5 h-8 w-8 text-accent/20" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path>
+          <path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path>
+        </svg>
+        <div class="mb-4 flex gap-1">
+          <!-- Иконки звезд -->
+          <!-- Можно добавить по аналогии -->
+        </div>
+        <p class="mb-6 text-sm leading-relaxed text-muted">“Покупал новый X5 — всё прошло быстро и прозрачно. Менеджер подобрал идеальную комплектацию, помог с кредитом. Рекомендую Danielrusky!”</p>
+        <div>
+          <p class="font-semibold text-primary">Алексей Морозов</p>
+          <p class="text-xs text-muted">BMW X5 2022</p>
+        </div>
+      </div>
+      <!-- Еще отзывы по аналогии -->
+    </div>
+  </div>
+</section>
+
+<!-- CTA секция -->
+<section id="home-cta" class="relative overflow-hidden bg-secondary py-20">
+  <div class="absolute inset-0 opacity-10">
+    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920&q=80" alt="" class="h-full w-full object-cover" aria-hidden="true"/>
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-secondary/90"></div>
+  <div class="relative z-10 mx-auto max-w-3xl px-4 text-center sm:px-6">
+    <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Подберём автомобиль за 24 часа</h2>
+    <p class="mt-4 text-lg text-white/70">Оставьте заявку — наш менеджер свяжется с вами и предложит лучшие варианты под ваш бюджет и пожелания.</p>
+    <div class="mt-8">
+      <a href="#home-contact" class="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm transition-all duration-300 cursor-pointer bg-accent text-primary font-semibold hover:bg-accent-hover shadow-lg shadow-accent/20">
+        Получить подбор
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Контактная секция -->
+<section id="home-contact" class="bg-surface py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mb-12 max-w-2xl text-center mx-auto">
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl text-primary">Свяжитесь с нами</h2>
+      <p class="mt-4 text-lg leading-relaxed text-muted">Оставьте заявку — мы перезвоним в течение 30 минут</p>
+      <div class="mt-5 h-1 w-16 rounded-full bg-accent mx-auto"></div>
+    </div>
+    <div class="grid gap-12 lg:grid-cols-2">
+      <!-- Контакты -->
+      <div class="space-y-6">
+        <div class="flex items-start gap-4">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-accent">
+            <!-- Телефон -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="lucide lucide-phone h-5 w-5"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+          </span>
+          <div>
+            <p class="text-sm font-medium text-muted">Телефон</p>
+            <a href="tel:+7(800)555-35-35" class="text-lg font-semibold text-primary hover:text-accent">+7 (800) 555-35-35</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-accent">
+            <!-- Email -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="lucide lucide-mail h-5 w-5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+          </span>
+          <div>
+            <p class="text-sm font-medium text-muted">Email</p>
+            <a href="mailto:info@danielrusky.ru" class="text-lg font-semibold text-primary hover:text-accent">info@danielrusky.ru</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-accent">
+            <!-- Адрес -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="lucide lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </span>
+          <div>
+            <p class="text-sm font-medium text-muted">Адрес</p>
+            <p class="text-lg font-semibold text-primary">Москва, ул. Автомобильная, 1</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-accent">
+            <!-- Время работы -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="lucide lucide-clock"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></svg>
+          </span>
+          <div>
+            <p class="text-sm font-medium text-muted">Режим работы</p>
+            <p class="text-lg font-semibold text-primary">Пн–Сб 9:00–20:00</p>
+          </div>
+        </div>
+      </div>
+      <!-- Форма заявки -->
+      <div class="mt-12">
+        <form class="rounded-2xl bg-white p-8 shadow-lg">
+          <div class="space-y-5">
+            <div>
+              <label for="contact-name" class="mb-1.5 block text-sm font-medium text-primary">Ваше имя</label>
+              <input id="contact-name" type="text" required placeholder="Иван Иванов" class="w-full rounded-xl border border-primary/10 bg-surface px-4 py-3 text-primary outline-none transition-colors focus:border-accent" />
+            </div>
+            <div>
+              <label for="contact-phone" class="mb-1.5 block text-sm font-medium text-primary">Телефон</label>
+              <input id="contact-phone" type="tel" required placeholder="+7 (999) 123-45-67" class="w-full rounded-xl border border-primary/10 bg-surface px-4 py-3 text-primary outline-none transition-colors focus:border-accent" />
+            </div>
+            <div>
+              <label for="contact-message" class="mb-1.5 block text-sm font-medium text-primary">Желаемый автомобиль</label>
+              <textarea id="contact-message" rows="4" placeholder="Например: BMW X5, бюджет до 5 млн" class="w-full resize-none rounded-xl border border-primary/10 bg-surface px-4 py-3 text-primary outline-none transition-colors focus:border-accent"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-accent py-3.5 font-semibold text-primary transition-colors hover:bg-accent-hover disabled:opacity-60">
+            Отправить заявку
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Подвал сайта -->
+<footer id="home-footer" class="bg-primary text-white">
+  <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="grid gap-12 md:grid-cols-3">
+      <!-- Логотип и краткая информация -->
+      <div>
+        <div class="mb-4 flex items-center gap-2.5">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/20 text-accent">
+            <!-- Иконка автомобиля -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="lucide lucide-car h-5 w-5" aria-hidden="true">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+              <circle cx="7" cy="17" r="2"></circle>
+              <path d="M9 17h6"></path>
+              <circle cx="17" cy="17" r="2"></circle>
+            </svg>
+          </span>
+          <span class="text-xl font-bold">Danielrusky</span>
+        </div>
+        <p class="text-sm leading-relaxed text-white/60">Ваш надёжный партнёр в мире автомобилей. Новые и подержанные автомобили с полным сопровождением сделки.</p>
+      </div>
+      <!-- Навигация -->
+      <div>
+        <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-accent">Навигация</h3>
+        <ul class="space-y-2">
+          <li><a href="#home-catalog" class="text-sm text-white/70 hover:text-accent">Каталог</a></li>
+          <li><a href="#home-benefits" class="text-sm text-white/70 hover:text-accent">Преимущества</a></li>
+          <li><a href="#home-process" class="text-sm text-white/70 hover:text-accent">Как купить</a></li>
+          <li><a href="#home-contact" class="text-sm text-white/70 hover:text-accent">Контакты</a></li>
+        </ul>
+      </div>
+      <!-- Контакты -->
+      <div>
+        <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-accent">Контакты</h3>
+        <ul class="space-y-3 text-sm text-white/70">
+          <li class="flex items-center gap-2">
+            <!-- Телефон -->
+            <svg class="lucide lucide-phone h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path>
+            </svg>
+            <a href="tel:+7(800)555-35-35">+7 (800) 555-35-35</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <!-- Email -->
+            <svg class="lucide lucide-mail h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            </svg>
+            <a href="mailto:info@danielrusky.ru">info@danielrusky.ru</a>
+          </li>
+          <li class="flex items-start gap-2">
+            <!-- Адрес -->
+            <svg class="lucide lucide-map-pin mt-0.5 h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Москва, ул. Автомобильная, 1</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 border-t border-white/10 pt-8 text-center text-sm text-white/40">
+      © 2026 Danielrusky. Все права защищены.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

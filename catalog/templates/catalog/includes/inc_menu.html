@@ -1,0 +1,21 @@
+
+<div class="d-flex flex-row justify-content-end flex-wrap">
+    <a href="{% url 'catalog:prohome' %}" class="btn btn-outline-light btn-sm mr-2">Главная</a>
+
+    {% if user.is_authenticated %}
+    <a href="{% url 'users:profile' %}" class="btn btn-outline-light btn-sm mr-2">Профиль</a>
+    <a href="{% url 'mailing:home' %}" class="btn btn-outline-light btn-sm mr-2">Рассылки</a>
+    <a href="{% url 'mailing:clients' %}" class="btn btn-outline-light btn-sm mr-2">Клиенты</a>
+    <a href="{% url 'mailing:messages' %}" class="btn btn-outline-light btn-sm mr-2">Сообщения</a>
+    <a href="{% url 'users:view_all_users' %}" class="btn btn-outline-light btn-sm mr-2">Users</a>
+    <a href="{% url 'catalog:list_product' %}" class="btn btn-outline-light btn-sm mr-2">Каталог</a>
+
+    <form method="post" action="{% url 'users:logout' %}" class="d-inline">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-outline-light btn-sm">Выйти</button>
+    </form>
+    {% else %}
+    <a href="{% url 'users:login' %}" class="btn btn-outline-light btn-sm mr-2">Войти</a>
+    <a href="{% url 'users:register' %}" class="btn btn-outline-light btn-sm">Регистрация</a>
+    {% endif %}
+</div>

@@ -1,0 +1,49 @@
+[
+  {
+    "model": "mailing.client",
+    "pk": 1,
+    "fields": {
+      "email": "client1@example.com",
+      "name": "Иван",
+      "surname": "Петров",
+      "patronymic": "Сергеевич",
+      "comment": "Постоянный клиент",
+      "owner": null
+    }
+  },
+  {
+    "model": "mailing.client",
+    "pk": 2,
+    "fields": {
+      "email": "client2@example.com",
+      "name": "Мария",
+      "surname": "Иванова",
+      "patronymic": "",
+      "comment": "Новый клиент",
+      "owner": null
+    }
+  },
+  {
+    "model": "mailing.message",
+    "pk": 1,
+    "fields": {
+      "subject": "Акция месяца",
+      "message": "Только до конца месяца скидка 20% на все товары!",
+      "image": null,
+      "owner": null
+    }
+  },
+  {
+    "model": "mailing.mailing",
+    "pk": 1,
+    "fields": {
+      "start_time": "2026-12-13T12:00:00",
+      "regularity": "daily",
+      "status": "created",
+      "message": 1,
+      "client": [1, 2],
+      "next_send_time": "2026-12-14T12:00:00",
+      "owner": null
+    }
+  }
+]

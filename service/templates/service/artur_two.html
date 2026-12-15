@@ -1,0 +1,486 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>DroneTech - Drone Product Landing Page</title>
+
+    <!-- Подключение CSS -->
+    <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet"/>
+    <link rel="stylesheet" href="{% static 'css/swiper-bundle.min.css' %}"/>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}"/>
+
+    <!-- Шрифт -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+    <!-- Внутренние стили для фона и уменьшения изображений -->
+    <style>
+        body {
+          /* Градиентный фон, похожий на оригинал */
+          background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          background-size: cover;
+        }
+        /* Уменьшаем изображения в галерее и на других местах */
+        .img-small {
+          width: 40px;
+          height: auto;
+          cursor: pointer;
+          border: 2px solid transparent;
+          border-radius: 4px;
+          transition: border 0.3s;
+        }
+        .img-small.active,
+        .img-small:hover {
+          border-color: #fff;
+        }
+    </style>
+
+</head>
+<body>
+<!-- ================= NAVBAR ================= -->
+<header class="w-100 bg-dark text-white py-4" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+    <div class="container d-flex justify-content-between align-items-center">
+        <!-- Логотип или название -->
+        <h1 class="h3 mb-0">DroneTech</h1>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar py-2">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">DroneTech</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-center gap-3">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#feature">Feature</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#specs">Specs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                    <a href="#" class="btn btn-primary ms-lg-3 mt-3 mt-lg-0">Buy Now</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+<!-- ================= HERO ================= -->
+<style>
+    /* Анимация кругового движения */
+    @keyframes moveInCircle {
+      0% { transform: translate(0, 0); }
+      25% { transform: translate(10px, 0); }
+      50% { transform: translate(10px, 10px); }
+      75% { transform: translate(0, 10px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    /* Класс для применения анимации */
+    .animated-drone {
+      animation: moveInCircle 4s infinite ease-in-out;
+    }
+</style>
+
+<section id="home" class="hero-section d-flex align-items-center" style="padding-top: 50px; padding-bottom: 50px;">
+    <div class="container text-center text-light">
+        <p class="small mb-2">DJI MAVIC PRO</p>
+        <h1 class="hero-title mb-4">See The World From A Higher <br><span>Perspective.</span></h1>
+        <p class="hero-subtitle mb-4">
+            Capture stunning aerial footage with advanced AI stabilization, extended flight time and professional camera
+            technology.
+        </p>
+        <div>
+            <a href="#" class="btn btn-primary me-3 mb-2">Explore Drone</a>
+            <a href="#" class="btn btn-outline-light mb-2">Watch Demo</a>
+        </div>
+        <div class="row align-items-center mt-5 justify-content-center">
+            <div class="col-md-3 mb-4 mb-md-0">
+                <h5 class="mb-2">4K Ultra HD</h5>
+                <p class="mb-4">Advanced Camera</p>
+                <h5 class="mb-2">30-Min</h5>
+                <p>Flight Time</p>
+            </div>
+            <div class="col-md-6">
+                <!-- Анимация движения -->
+                <img src="{% static 'images/drone1.png' %}" class="img-fluid animated-drone" alt="Drone"
+                     style="max-height: 250px;">
+            </div>
+            <div class="col-md-3 mb-4 mb-md-0">
+                <h5 class="mb-2">AI Obstacle</h5>
+                <p class="mb-4">Avoidance</p>
+                <h5 class="mb-2">Used By</h5>
+                <p>Professionals</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="feature" class="py-5" style="background-color: rgba(255,255,255,0.05);">
+    <div class="container text-center text-light">
+        <h2 class="mb-5">Powerful Feature Built For <br><span>Professional.</span></h2>
+        <div class="row align-items-center">
+            <div class="col-md-3">
+                <div class="feature-card mb-4 text-start p-3 border rounded bg-dark">
+                    <h5>4K Ultra-Stabilized Camera</h5>
+                    <p>Capture crystal-clear aerial footage.</p>
+                </div>
+                <div class="feature-card mb-4 text-start p-3 border rounded bg-dark">
+                    <h5>Smart Auto Return</h5>
+                    <p>Automatic safe home landing.</p>
+                </div>
+            </div>
+            <div class="col-md-6 my-4 my-md-0">
+                <img src="{% static 'images/drone2.png' %}" class="img-fluid" alt="Drone" style="max-height: 300px;">
+            </div>
+            <div class="col-md-3">
+                <div class="feature-card mb-4 text-start p-3 border rounded bg-dark">
+                    <h5>Extended 35-Min Flight</h5>
+                    <p>Optimized battery performance.</p>
+                </div>
+                <div class="feature-card mb-4 text-start p-3 border rounded bg-dark">
+                    <h5>Precision GPS</h5>
+                    <p>Ultra accurate navigation system.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SPECIFICATIONS ================= -->
+<section id="specs" class="py-5" style="background-color: rgba(255,255,255,0.05);">
+    <div class="container text-light">
+        <h2 class="mb-5 text-center">Technical Specifications <br><span>For Drone</span></h2>
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center mb-4 mb-md-0">
+                <img src="{% static 'images/drone3.png' %}" class="img-fluid" alt="Drone" style="max-height: 300px;">
+            </div>
+            <div class="col-md-7">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-transparent border-0 text-light"><strong>Flight Performance:</strong>
+                        Max Speed 72 km/h
+                    </li>
+                    <li class="list-group-item bg-transparent border-0 text-light"><strong>Transmission
+                        Distance:</strong> Up to 15 km
+                    </li>
+                    <li class="list-group-item bg-transparent border-0 text-light"><strong>Battery & Power:</strong>
+                        5200 mAh Li-Po
+                    </li>
+                    <li class="list-group-item bg-transparent border-0 text-light"><strong>Weight:</strong> 907 grams
+                    </li>
+                    <li class="list-group-item bg-transparent border-0 text-light"><strong>Memory:</strong> 32GB
+                        Internal
+                    </li>
+                    <li class="list-group-item bg-transparent border-0 text-light"><strong>Safety:</strong>
+                        Multi-Directional Obstacle Sensors
+                    </li>
+                </ul>
+                <a href="#" class="btn btn-primary mt-3">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PRODUCT SHOWCASE ================= -->
+<section class="drone-hero py-5" id="droneHero" style="background-color: rgba(255,255,255,0.05);">
+    <div class="container text-center text-light">
+        <!-- Main Drone -->
+        <div class="drone-display mb-4">
+            <img id="mainDroneImage" src="{% static 'images/drone1.png' %}" alt="DJI Mavic Pro"
+                 style="max-height: 300px;">
+        </div>
+        <h2 id="droneTitle">DJI Mavic Pro</h2>
+        <p id="droneSpecs">4K Camera • 30 Min Flight • Pro Stabilization</p>
+        <!-- Thumbnails -->
+        <div class="drone-thumbs d-flex justify-content-center gap-2 mt-3 flex-wrap">
+            <img class="drone-thumb active img-small" src="{% static 'images/drone1.png' %}"
+                 data-large="{% static 'images/drone1.png' %}" data-title="DJI Mavic Pro"
+                 data-specs="4K Camera • 30 Min Flight • Pro Stabilization" alt="DJI Mavic Pro">
+            <img class="drone-thumb img-small" src="{% static 'images/drone2.png' %}"
+                 data-large="{% static 'images/drone2.png' %}" data-title="DJI Air 2S"
+                 data-specs="5.4K Video • 31 Min Flight" alt="DJI Air 2S">
+            <img class="drone-thumb img-small" src="{% static 'images/drone3.png' %}"
+                 data-large="{% static 'images/drone3.png' %}" data-title="DJI Air 2S"
+                 data-specs="5.4K Video • 31 Min Flight" alt="DJI Air 2S">
+            <img class="drone-thumb img-small" src="{% static 'images/drone4.png' %}"
+                 data-large="{% static 'images/drone4.png' %}" data-title="DJI Air 2S"
+                 data-specs="5.4K Video • 31 Min Flight" alt="DJI Air 2S">
+        </div>
+    </div>
+</section>
+
+<!-- ================= TRENDING ================= -->
+<section class="trending py-5" style="background-color: rgba(0,0,0,0.3);">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Trending Drones</h2>
+            <p class="fw-light">Top selling drones this month</p>
+        </div>
+        <!-- Swiper Slider -->
+        <div class="swiper trending-slider">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="trend-card bg-dark p-3 rounded text-center">
+                        <img src="{% static 'images/drone1.png' %}" alt="Mavic Air 2"
+                             style="width:100px%; max-height:150px;">
+                        <h6 class="mt-2">Mavic Air 2</h6>
+                        <span>$899</span>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="trend-card bg-dark p-3 rounded text-center">
+                        <img src="{% static 'images/drone2.png' %}" alt="Mavic Air 2"
+                             style="width:100px%; max-height:150px;">
+                        <h6 class="mt-2">Mavic Air 2</h6>
+                        <span>$899</span>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="trend-card bg-dark p-3 rounded text-center">
+                        <img src="{% static 'images/drone3.png' %}" alt="Mavic Air 2"
+                             style="width:100px%; max-height:150px;">
+                        <h6 class="mt-2">Mavic Air 2</h6>
+                        <span>$899</span>
+                    </div>
+                </div>
+                <!-- more slides as needed -->
+            </div>
+            <!-- Navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= MISSION ================= -->
+<section class="missions py-5" style="background-color: rgba(255,255,255,0.05);">
+    <div class="container">
+        <h2 class="text-center mb-4">Build For Every Mission</h2>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="mission-card bg-dark p-3 rounded">
+                    <img src="{% static 'images/mission1.jpg' %}" class="img-fluid mb-3" style="max-height:80px;">
+                    <h5>Filmmaking</h5>
+                    <p>Cinematic aerial storytelling</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="mission-card bg-dark p-3 rounded">
+                    <img src="{% static 'images/mission2.jpg' %}" class="img-fluid mb-3" style="max-height:80px;">
+                    <h5>Agriculture</h5>
+                    <p>Smart farming solutions</p>
+                </div>
+            </div>
+            <!-- more mission cards as needed -->
+        </div>
+    </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<style>
+    /* Размеры изображений галереи */
+    .img-small {
+      width: 300px !important; /* задаёт фиксированную ширину */
+      height: auto !important; /* сохраняет пропорции */
+    }
+</style>
+
+<section id="gallery" class="py-5" style="background-color: rgba(0,0,0,0.2);">
+    <div class="container">
+        <h2 class="section-title mb-4 text-center">Our Drone Gallery</h2>
+        <div class="row g-3">
+            <div class="col-md-3"><img src="{% static 'images/shot1.jpg' %}" class="img-small rounded" alt="Shot 1">
+            </div>
+            <div class="col-md-3"><img src="{% static 'images/shot2.jpg' %}" class="img-small rounded" alt="Shot 2">
+            </div>
+            <div class="col-md-3"><img src="{% static 'images/shot3.jpg' %}" class="img-small rounded" alt="Shot 3">
+            </div>
+            <div class="col-md-3"><img src="{% static 'images/shot4.jpg' %}" class="img-small rounded" alt="Shot 4">
+            </div>
+            <div class="col-md-3"><img src="{% static 'images/shot5.jpg' %}" class="img-small rounded" alt="Shot 5">
+            </div>
+            <div class="col-md-3"><img src="{% static 'images/shot6.jpg' %}" class="img-small rounded" alt="Shot 6">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="py-5" style="background-color: rgba(0,0,0,0.3);">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Trusted By Professionals</h2>
+            <p>Chosen by filmmakers, engineers, and industry leaders.</p>
+        </div>
+        <!-- Swiper Testimonials -->
+        <div class="swiper testimonial-slider">
+            <div class="swiper-wrapper">
+                <!-- Card 1 -->
+                <div class="swiper-slide">
+                    <div class="testimonial-box bg-dark p-3 rounded text-center text-light">
+                        <img src="{% static 'images/user1.jpg' %}" class="rounded-circle mb-2" style="width:100px;">
+                        <h5>Sarah Mitchel</h5>
+                        <small>Professional Filmmaker</small>
+                        <div>★★★★★</div>
+                        <p>“The stability and image clarity are exceptional. Complete creative freedom in the air.”</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="swiper-slide">
+                    <div class="testimonial-box bg-dark p-3 rounded text-center text-light">
+                        <img src="{% static 'images/user2.jpg' %}" class="rounded-circle mb-2" style="width:100px;">
+                        <h5>James Carter</h5>
+                        <small>Agriculture Specialist</small>
+                        <div>★★★★★</div>
+                        <p>“DroneTech transformed how we monitor crops. Accurate data with long flight time.”</p>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= BLOG ================= -->
+<style>
+    .img-small {
+      width: 100px; /* или другая нужная ширина */
+      height: auto;
+    }
+</style>
+
+<section id="blog" class="py-5" style="background-color: rgba(255,255,255,0.05);">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Insights & Tips</h2>
+            <p class="fw-normal">Stay updated with drone technology, guides and expert knowledge.</p>
+        </div>
+        <div class="row g-4">
+            <!-- Blog Card 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card bg-dark text-light h-100 rounded">
+                    <img src="{% static 'images/blog1.jpg' %}" class="card-img-top img-small" alt="Drone Camera"/>
+                    <div class="card-body">
+                        <h5 class="card-title">How AI Is Transforming Modern Drones</h5>
+                        <p class="card-text">Discover how artificial intelligence enables smarter navigation, obstacle
+                            avoidance, and cinematic automation.</p>
+                        <a href="#" class="btn btn-primary">Read More →</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Аналогично для остальных карточек -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card bg-dark text-light h-100 rounded">
+                    <img src="{% static 'images/blog2.jpg' %}" class="card-img-top img-small" alt="Drone Flight"/>
+                    <div class="card-body">
+                        <h5 class="card-title">Beginner’s Guide To Flying Drones Safely</h5>
+                        <p class="card-text">Learn essential safety rules, flight tips and regulations every drone pilot
+                            should know.</p>
+                        <a href="#" class="btn btn-primary">Read More →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card bg-dark text-light h-100 rounded">
+                    <img src="{% static 'images/blog3.jpg' %}" class="card-img-top img-small" alt="Drone Photography"/>
+                    <div class="card-body">
+                        <h5 class="card-title">Top Drone Photography Tips</h5>
+                        <p class="card-text">Master lighting, composition and camera settings to capture professional
+                            aerial visuals.</p>
+                        <a href="#" class="btn btn-primary">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<section id="contact" class="py-5" style="background-color: rgba(0,0,0,0.2);">
+    <div class="container">
+        <div class="row gy-4 justify-content-between text-light">
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-brand">DroneTech</h5>
+                <p class="footer-text">Professional drones built for performance, precision, and reliability.</p>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h6 class="footer-title">Quick Links</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h6 class="footer-title">Use Cases</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Photography</a></li>
+                    <li><a href="#">Surveying</a></li>
+                    <li><a href="#">Agriculture</a></li>
+                    <li><a href="#">Inspection</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h6 class="footer-title">Resources</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">Tutorials</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Case Studies</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h6 class="footer-title">Supports</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Tutorials</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-newsletter text-center mt-4">
+            <h6 class="footer-title">Stay Updated</h6>
+            <form class="d-flex justify-content-center">
+                <input type="email" class="form-control me-2" placeholder="Your email" required
+                       style="max-width: 300px;">
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+        </div>
+        <hr class="mt-4" style="border-color: #444;">
+        <div class="footer-bottom text-center mt-3">
+            <p>© 2026 DroneTech. Free HTML Template by <a href="https://templatesjungle.com/" target="_blank"
+                                                          style="color: #fff;">TemplatesJungle</a></p>
+        </div>
+    </div>
+</section>
+
+<!-- Скрипты -->
+<script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+<script src="{% static 'js/swiper-bundle.min.js' %}"></script>
+<script src="{% static 'js/mainu.js' %}"></script>
+
+<!-- Скрипт для переключения миниатюр -->
+<script>
+    document.querySelectorAll('.drone-thumb').forEach(function(img) {
+      img.addEventListener('click', function() {
+        document.getElementById('mainDroneImage').src = this.dataset.large;
+        document.getElementById('droneTitle').textContent = this.dataset['title'];
+        document.getElementById('droneSpecs').textContent = this.dataset['specs'];
+
+        document.querySelectorAll('.drone-thumb').forEach(i => i.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+</script>
+
+</body>
+</html>
